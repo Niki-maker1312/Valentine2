@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>noooo</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body{
+                background-color: darkred;
+            }
+
+            #timer {
+                font-size: 150px;
+                font-weight: bold;
+                color: #ffd700;
+                margin: 30px auto;
+                padding: 30px;
+                width: 75px;
+                border: 3px solid white;
+                border-radius: 20px;
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+            h1{
+                font-size: 80px;
+                text-align: center;
+                color: white;
+                
+            }
+            .gif-container {
+                margin: 20px auto;
+                width: 700px;
+                text-align: center;
+                height: 500px;
+                margin-bottom: 150px;
+            }
+            .gif-container2{
+                margin: 20px auto;
+                width: 400px;
+                height: 150px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div id="timer">3</div>
+
+        <script>
+            let timeLeft = 3;
+            const timerElement = document.getElementById('timer');
+
+            const countdown = setInterval(function () {
+                timeLeft--;
+                timerElement.textContent = timeLeft;
+
+                if (timeLeft <= 0) {
+                    clearInterval(countdown);
+                    window.location.href = "index.html";
+                }
+            }, 1000);
+        </script>
+        <div class="gif-container">
+            <img src="https://media.tenor.com/g8OFVThZDtsAAAAM/lilo-s.gif" width="100%">
+        </div>
+        <h1>try againnnnnnnnnnn</h1>
+        <div class="gif-container2">
+            <img src="https://media.tenor.com/GvToDWtSiNoAAAAj/stitch-chorando.gif" width="100%">
+        </div>
+        
+    </body>
+</html>

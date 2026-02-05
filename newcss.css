@@ -1,0 +1,67 @@
+p{
+    font-size: 100px;
+    color: firebrick;
+    text-align: center
+}
+.button{
+    font-size: 60px;
+    text-align: center;
+    display: block;
+    margin-left: 50px;
+    margin-right: 50px;
+    width: 200px; 
+
+}
+.button:hover {
+    background-color: #ff4757;
+    transform: scale(1.05);
+}
+#timer, p {
+    margin-top: 300px; 
+}
+body {
+    background-color: #ff6b6b;
+    font-size: 30px;
+    text-align: center;
+}
+.gif-container {
+    width: 300px;
+    margin: 20px auto;
+}
+
+/* Media Query für Handys (Bildschirmbreite < 768px) */
+@media only screen and (max-width: 768px) {
+    body {
+        font-size: 20px; /* Kleinere Schrift auf Handys */
+        padding: 10px;   /* Weniger Abstand am Rand */
+    }
+    .gif-container {
+        width: 90%;      /* GIF füllt fast die ganze Breite */
+    }
+    .button {
+        width: 80%;      /* Buttons breiter machen */
+        font-size: 20px; /* Schriftgröße anpassen */
+        margin: 10px;    /* Abstand zwischen Buttons */
+    }
+}
+
+.button {
+    padding: 15px 25px; /* Mehr Platz zum Drücken */
+    margin: 10px;       /* Abstand zwischen Buttons */
+    font-size: 18px;    /* Lesbare Schriftgröße */
+}
+
+/* Fingerfreundliche Buttons auf Handys */
+@media only screen and (max-width: 768px) {
+    .button {
+        padding: 20px 30px;
+        font-size: 22px;
+        width: 80%; /* Fast volle Breite */
+    }
+}
+@media only screen and (max-width: 768px) {
+    .gif-container img {
+        width: 100%; /* GIF füllt den Container */
+        height: auto; /* Höhe automatisch anpassen */
+    }
+}
